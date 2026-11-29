@@ -106,7 +106,7 @@ int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
     return &a[index];
 }
 void test2(){
-    int arr[]={1, 2, 3, 4};int n=4;
+    int arr[]={1, 2,2, 3, 4};int n=5;
     int a;
     int *  ptr = find_longest_ascending_subarray(arr,n,a);
     cout << (ptr - arr) << " "  << a << endl;
