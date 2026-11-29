@@ -115,7 +115,7 @@ int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
 void test2(){
     int arr[]={1, 2, 2, 3, 4};int n=5;
     int a,c;
-    int *ptr = find_longest_ascending_subarray(arr,n,a);
+    int * const ptr = find_longest_ascending_subarray(arr,n,a);
     for (int i = 0;i < n;i++) if (arr[i] == *ptr) {
         c= i;
         break;
@@ -130,7 +130,7 @@ int* merge_two_arrays(int *a, int *b, int na, int nb, int &nc);
 
 // TODO
 int main(){
-    //test1();
+    test1();
     test2();
     return 0;
 }
