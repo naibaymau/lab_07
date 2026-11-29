@@ -97,9 +97,9 @@ int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
     int index = 0;
     int j;
     subarray_length =1;
-    for (int i =0;i<n;i++){
+    for (int i =0;i<n-1;i++){
         for (j =i+1; j<n;j++){
-            if (a[j] <= a[i] || j == n-1) break;
+            if (a[j] <= a[i]) break;
         }
         if (j-i > subarray_length) subarray_length = j-i;
     }
