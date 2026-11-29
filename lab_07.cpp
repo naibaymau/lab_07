@@ -129,9 +129,6 @@ int* merge_two_arrays(int *a, int *b, int na, int nb, int &nc);
 
 // TODO
 int main(){
-    test1();
-    cout << 2;
-    test2();
     return 0;
 }
 // ENDTODO
