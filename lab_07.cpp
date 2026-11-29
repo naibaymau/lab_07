@@ -95,8 +95,6 @@ void test1(){
         break;
     }
     cout << c << " " << a << " " << b << endl;
-    delete ptr;
-    ptr = nullptr;
 }
 
 int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
@@ -122,8 +120,6 @@ void test2(){
         break;
     }
     cout << c << " "  << a << endl;
-    delete ptr;
-    ptr = nullptr;
 }
 
 void swap_arrays(int *&a, int *&b, int &na, int &nb);
