@@ -89,13 +89,14 @@ int* find_largest_sum_subarray(int *a, int n, int &largest_sum, int &subarray_le
 void test1(){
     int arr[]={-2, 1, -3, 4, -1, 2, 1, -5};int n = 8;
     int a,b,c;
-    int * const ptr = find_largest_sum_subarray(arr,n,a,b);
+    int * ptr = find_largest_sum_subarray(arr,n,a,b);
     for (int i = 0;i < n;i++) if (arr[i] == *ptr) {
         c= i;
         break;
     }
     cout << c << " " << a << " " << b << endl;
     delete ptr;
+    ptr = nullptr;
 }
 
 int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
@@ -115,13 +116,14 @@ int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
 void test2(){
     int arr[]={1, 2, 2, 3, 4};int n=5;
     int a,c;
-    int * const ptr = find_longest_ascending_subarray(arr,n,a);
+    int *  ptr = find_longest_ascending_subarray(arr,n,a);
     for (int i = 0;i < n;i++) if (arr[i] == *ptr) {
         c= i;
         break;
     }
     cout << c << " "  << a << endl;
     delete ptr;
+    ptr = nullptr;
 }
 
 void swap_arrays(int *&a, int *&b, int &na, int &nb);
