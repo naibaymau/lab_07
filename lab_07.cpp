@@ -66,4 +66,8 @@ int* generate_even_array(int *arr, int n, int *count){
 }
 
 // TODO
+int main(){
+    cout << 1 << endl;
+    return 0;
+}
 // ENDTODO
