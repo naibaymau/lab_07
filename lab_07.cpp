@@ -120,9 +120,10 @@ void test2(){
         c= i;
         break;
     }
-    cout << c << " "  << a << endl;
+    cout << c << " fsafasfas"  << a << endl;
     delete ptr;
 }
+
 void swap_arrays(int *&a, int *&b, int &na, int &nb);
 int* concatenate_two_arrays(int *a, int *b, int na, int nb);
 int* merge_two_arrays(int *a, int *b, int na, int nb, int &nc);
