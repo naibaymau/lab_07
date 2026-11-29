@@ -120,7 +120,6 @@ void test2(){
         c= i;
         break;
     }
-    cout << "gay";
     cout << c << " "  << a << endl;
     delete ptr;
 }
