@@ -96,7 +96,7 @@ void test1(){
 int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
     int index = 0;
     int j;
-    subarray_length =1;
+    subarray_length =2;
     for (int i =0;i<n;i++){
         for (j =i+1; j<n;j++){
             if (a[j] <= a[i] || j == n-1) break;
