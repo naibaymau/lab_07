@@ -76,8 +76,8 @@ int* find_largest_sum_subarray(int *a, int n, int &largest_sum, int &subarray_le
         int *b = new int[n]{0};
         int indexRes = n-1;
         int res = a[0];
-        for (i =0;i<n;i++){
-            for (int j = 0; j<n;j++){
+        for (int j = 0; j<n;j++){
+            for (i =0;i<n;i++){
                 if (j+i <n) b[j] += a[j+i];
                 if (b[j] >res && j <= indexRes) {
                     res = b[j];
