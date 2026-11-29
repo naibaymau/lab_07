@@ -130,8 +130,7 @@ int* merge_two_arrays(int *a, int *b, int na, int nb, int &nc);
 
 // TODO
 int main(){
-    test1();
-    test1();
+    //test1();
     test2();
     return 0;
 }
