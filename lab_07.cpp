@@ -103,10 +103,10 @@ int* find_longest_ascending_subarray(int *a, int n, int &subarray_length){
         if (a[j-1] > a[j]){
             i++;j++;
         } else {
-            if (j-i > subarray_length) subarray_length = j-i;
             i++;
             j=i+1;
         }
+        if (j-i > subarray_length) subarray_length = j-i;
     }
     return &a[index];
 }
