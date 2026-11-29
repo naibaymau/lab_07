@@ -120,7 +120,7 @@ void test2(){
         c= i;
         break;
     }
-    cout << c << a << endl;
+    cout << c << " "  << a << endl;
     delete ptr;
 }
 void swap_arrays(int *&a, int *&b, int &na, int &nb);
