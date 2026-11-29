@@ -68,17 +68,18 @@ int* generate_even_array(int *arr, int n, int *count){
 int* find_largest_sum_subarray(int *a, int n, int &largest_sum, int &subarray_length){
     if (n == 1 ) {
         subarray_length = 1;
-        return &a[1];
+        largest_sum = a[0];
+        return &a[0];
     }
     else {
         int i;
         int *b = new int[n]{0};
-        int indexRes = 0;
-        int res = 0;
+        int indexRes = n-1;
+        int res = a[0];
         for (i =0;i<n;i++){
             for (int j = 0; j<n;j++){
                 if (j+i <n) b[j] += a[j+i];
-                if (b[j] >res) {
+                if (b[j] >res && j < indexRes) {
                     res = b[j];
                     indexRes = j;
                     largest_sum = b[j];
@@ -98,7 +99,7 @@ void test1(){
         c= i;
         break;
     }
-    cout << c << " " << a << " " << b;
+    cout << c << " " << a << " " << b << endl;
     delete ptr;
 }
 
