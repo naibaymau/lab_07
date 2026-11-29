@@ -64,10 +64,52 @@ int* generate_even_array(int *arr, int n, int *count){
     }
     return nullptr;
 }
-//dd
+
+int* find_largest_sum_subarray(int *a, int n, int &largest_sum, int &subarray_length){
+    if (n == 1 ) {
+        subarray_length = 1;
+        return &a[1];
+    }
+    else {
+        int i;
+        int *b = new int[n]{0};
+        int indexRes = 0;
+        int res = 0;
+        for (i =0;i<n;i++){
+            for (int j = 0; j<n;j++){
+                if (j+i <n) b[j] += a[j+i];
+                if (b[j] >res) {
+                    res = b[j];
+                    indexRes = j;
+                    largest_sum = b[j];
+                    subarray_length = i+1;
+                }
+            }
+        }
+        delete []b;
+        return &a[indexRes];
+    }
+}
+void test1(){
+    int arr[]={-2, 1, -3, 4, -1, 2, 1, -5};int n = 8;
+    int a,b,c;
+    int * const ptr = find_largest_sum_subarray(arr,n,a,b);
+    for (int i = 0;i < n;i++) if (arr[i] == *ptr) {
+        c= i;
+        break;
+    }
+    cout << c << " " << a << " " << b;
+    delete ptr;
+}
+
+int* find_longest_ascending_subarray(int *a, int n, int &subarray_length);
+void swap_arrays(int *&a, int *&b, int &na, int &nb);
+int* concatenate_two_arrays(int *a, int *b, int na, int nb);
+int* merge_two_arrays(int *a, int *b, int na, int nb, int &nc);
+
 // TODO
 int main(){
-    cout << 1 << endl;
+    test1();
     return 0;
 }
 // ENDTODO
